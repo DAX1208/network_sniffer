@@ -1,4 +1,4 @@
-# CodeAlpha_Basic-Network-Sniffer
+# Network-Sniffer
 # Network Sniffer
 
 `network_sniffer.py` is a cross-platform packet sniffer written in Python for Windows and Linux. It captures live network traffic using raw sockets, prints decoded packet details in the terminal, and can optionally save captures to a JSON file.
